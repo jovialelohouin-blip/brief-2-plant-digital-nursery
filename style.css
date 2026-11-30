@@ -1,0 +1,54 @@
+/*reglages généraux*/
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+   background-color: #EAF3E8; 
+   color: #000000;
+}
+   
+ /* barre de navigation */ 
+header {
+  background: #546145;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 5vw;
+  height: auto;
+}
+
+header nav {
+  background: transparent;   /* supprime le vert clair */
+  display: flex;
+  gap: 8px;
+  margin-left: auto;         /* colle les onglets à droite */
+}
+
+header nav ul {
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: transparent;
+}
+
+header nav a {
+    background-color: #91B79A;
+  position: relative;
+  color: #000000;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 9px 18px;
+  border-radius: 999px;
+  transition: background .25s, transform .25s;
+}
+
+header nav a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+header nav a.actif {
+  background: #FFFF;
+  color: #000000;
+}
