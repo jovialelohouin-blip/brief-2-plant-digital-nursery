@@ -1,54 +1,213 @@
-/*reglages généraux*/
+/* 1. RÉGLAGES GÉNÉRAUX */
 
-body{
-    font-family: Arial, Helvetica, sans-serif;
-   background-color: #EAF3E8; 
-   color: #000000;
-}
-   
- /* barre de navigation */ 
-header {
-  background: #546145;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 14px 5vw;
-  height: auto;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-header nav {
-  background: transparent;   /* supprime le vert clair */
-  display: flex;
-  gap: 8px;
-  margin-left: auto;         /* colle les onglets à droite */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #EAF3E8;
+    color: #34483D;
+    line-height: 1.6;
 }
 
-header nav ul {
-  display: flex;
-  gap: 8px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  background: transparent;
+
+/* 2. EN-TÊTE */
+
+.header {
+    background-color: #546145;
+    min-height: 85px;
+    padding: 10px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-header nav a {
-    background-color: #91B79A;
-  position: relative;
-  color: #000000;
-  text-decoration: none;
-  font-weight: 700;
-  padding: 9px 18px;
-  border-radius: 999px;
-  transition: background .25s, transform .25s;
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-weight: bold;
 }
 
-header nav a:hover {
-  background: rgba(255, 255, 255, 0.2);
-  transform: translateY(-2px);
+.logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
 }
 
-header nav a.actif {
-  background: #FFFF;
-  color: #000000;
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #34483D;
+    background-color: #AFC5A8;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+    background-attachment: ;
+}
+
+
+.navigation a:hover {
+    background-color: #F8F8EF;
+}
+.active{
+  background-color: #F8F8EF;
+}
+
+/* 3. BANNIÈRE PRINCIPALE */
+
+.hero {
+    min-height: 370px;
+    background-image: url(images/img\ bannière.jpg);
+    background-image:cover;
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: flex-start;
+
+    padding: 25px 35px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.hero p {
+    font-size: 18px;
+    font-weight: bold;
+    max-width: 500px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 75px;
+    margin-left: 300px;
+
+    background-color: #AFC5A8;
+    color: #173B29;
+
+    padding: 12px 25px;
+    border-radius: 25px;
+
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* 4. PRÉSENTATION DU PROJET */
+
+.presentation {
+    width: 90%;
+    margin: 20px auto 40px;
+
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 30px;
+
+    align-items: center;
+    background-color: #F7F8F1;
+}
+
+.presentation-text h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 25px;
+}
+
+.presentation-text p {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.presentation-image img {
+    height:411px;
+    width: 538px;
+    object-fit: cover;
+    border-radius: 20px;
+    
+}
+
+
+/* 5. INTÉRÊT DU PROJET */
+
+.interet {
+    width: 90%;
+    margin: 40px auto;
+}
+
+.interet h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+.cartes-interet {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.carte img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.carte p {
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 8px;
+    padding: 0 8px;
+}
+
+
+/* 6. PIED DE PAGE */
+
+.footer {
+    background-color: #546145;
+    color: white;
+
+    text-align: center;
+    padding: 20px;
+
+    width: 95%;
+    margin: 50px auto 20px;
+}
+
+.footer h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+
+/* 7. RESPONSIVE : TABLETTES */
+
+@media screen and (max-width: 800px) {
+
+    .presentation {
+        grid-template-columns: 1fr
+ }
 }
