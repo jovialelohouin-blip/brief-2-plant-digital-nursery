@@ -1,213 +1,544 @@
 /* 1. RÉGLAGES GÉNÉRAUX */
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #EAF3E8;
-    color: #34483D;
-    line-height: 1.6;
+  font-family: Arial, sans-serif;
+  background-color: #EAF3E8;
+  color: #34483D;
+  line-height: 1.6;
 }
 
 
 /* 2. EN-TÊTE */
 
 .header {
-    background-color: #546145;
-    min-height: 85px;
-    padding: 10px 30px;
+  background-color: #546145;
+  min-height: 85px;
+  padding: 10px 30px;
 
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: white;
-    font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-weight: bold;
 }
 
 .logo img {
-    width: 50px;
-    height: 50px;
-    object-fit: contain;
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
 }
 
 .navigation {
-    display: flex;
-    align-items: center;
-    gap: 25px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
 }
 
 .navigation a {
-    text-decoration: none;
-    color: #34483D;
-    background-color: #AFC5A8;
-    padding: 10px 22px;
-    border-radius: 25px;
-    font-weight: bold;
-    background-attachment: ;
+  text-decoration: none;
+  color: #34483D;
+  background-color: #AFC5A8;
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-weight: bold;
+  background-attachment: ;
 }
 
 
 .navigation a:hover {
-    background-color: #F8F8EF;
+  background-color: #F8F8EF;
+  color: #821ece;
 }
-.active{
+
+.navigation :active {
   background-color: #F8F8EF;
 }
 
 /* 3. BANNIÈRE PRINCIPALE */
 
 .hero {
-    min-height: 370px;
-    background-image: url(images/img\ bannière.jpg);
-    background-image:cover;
+  min-height: 370px;
+  background-image: url(images/img\ bannière.jpg);
+  background-image: cover;
 
-    background-size: cover;
-    background-position: center;
+  background-size: cover;
+  background-position: center;
 
-    display: flex;
-    align-items: flex-start;
+  display: flex;
+  align-items: flex-start;
 
-    padding: 25px 35px;
-    color: white;
+  padding: 25px 35px;
+  color: white;
 }
 
 .hero-content {
-    max-width: 600px;
+  max-width: 600px;
 }
 
 .hero h1 {
-    font-size: 30px;
-    margin-bottom: 5px;
+  font-size: 30px;
+  margin-bottom: 5px;
 }
 
 .hero p {
-    font-size: 18px;
-    font-weight: bold;
-    max-width: 500px;
+  font-size: 18px;
+  font-weight: bold;
+  max-width: 500px;
 }
 
 .button {
-    display: inline-block;
-    margin-top: 75px;
-    margin-left: 300px;
+  display: inline-block;
+  margin-top: 75px;
+  margin-left: 300px;
 
-    background-color: #AFC5A8;
-    color: #173B29;
+  background-color: #AFC5A8;
+  color: #173B29;
 
-    padding: 12px 25px;
-    border-radius: 25px;
+  padding: 12px 25px;
+  border-radius: 25px;
 
-    text-decoration: none;
-    font-weight: bold;
+  text-decoration: none;
+  font-weight: bold;
+}
+.button:hover{
+    background-color: #5b6d5b;
+  color: #9d6648;
 }
 
 
 /* 4. PRÉSENTATION DU PROJET */
 
 .presentation {
-    width: 90%;
-    margin: 20px auto 40px;
+  width: 90%;
+  margin: 20px auto 40px;
 
-    display: grid;
-    grid-template-columns: 1.2fr 0.8fr;
-    gap: 30px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 30px;
 
-    align-items: center;
-    background-color: #F7F8F1;
+  align-items: center;
+  background-color: #F7F8F1;
 }
 
 .presentation-text h2 {
-    text-align: center;
-    margin-bottom: 30px;
-    font-size: 25px;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 25px;
 }
 
 .presentation-text p {
-    font-weight: bold;
-    font-size: 16px;
+  font-weight: bold;
+  font-size: 16px;
 }
 
 .presentation-image img {
-    height:411px;
-    width: 538px;
-    object-fit: cover;
-    border-radius: 20px;
-    
+  height: 411px;
+  width: 538px;
+  object-fit: cover;
+  border-radius: 20px;
+
 }
 
 
 /* 5. INTÉRÊT DU PROJET */
 
 .interet {
-    width: 90%;
-    margin: 40px auto;
+  width: 90%;
+  margin: 40px auto;
 }
 
 .interet h2 {
-    text-align: center;
-    margin-bottom: 25px;
-    font-size: 25px;
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 25px;
 }
 
 .cartes-interet {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 35px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
 }
 
 .carte img {
-    width: 100%;
-    height: 240px;
-    object-fit: cover;
-    border-radius: 15px;
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 15px;
 }
 
 .carte p {
-    font-weight: bold;
-    font-size: 15px;
-    margin-top: 8px;
-    padding: 0 8px;
+  font-weight: bold;
+  font-size: 15px;
+  margin-top: 8px;
+  padding: 0 8px;
 }
+
+/* css page pépinière */
+.pepiniere {
+  background-color: #e8f1eb;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.pepiniere h1 {
+  color: #1B4332;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.pepiniere p {
+  font-size: 16px;
+  margin-bottom: 35px;
+}
+
+/* Organisation des cartes avec grid */
+.cartes-pepiniere {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 25px;
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.carte-etape {
+  width: 100%;
+}
+
+.carte-etape.centree {
+  grid-column: 1 / -1;
+  max-width: 410px;
+  margin: 0 auto;
+}
+
+/* Images des cartes */
+.carte-etape img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.carte-etape img:hover {
+  transform: scale(1.05);
+}
+
+/* Titres */
+.carte-etape h2 {
+  color: #176b3a;
+  font-size: 19px;
+  padding: 15px 10px 0;
+  margin: 0;
+}
+
+/* Style des flèches */
+.fleche {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1B4332;
+  margin-bottom: 30px;
+}
+
+/* css page etape */*
+
+.page-etape {
+  max-width: 950px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 25px 20px 50px;
+  flex: 1;
+}
+
+/* Bouton Retour */
+.bouton-retour {
+  margin-bottom: 15px;
+}
+
+.btn-retour {
+  display: inline-block;
+  background-color: #7d8f7d;
+  color: #111;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 6px 18px;
+  border-radius: 20px;
+  transition: background-color 0.2s;
+}
+
+.btn-retour:hover {
+  background-color: #5b6d5b;
+  color: #e85c10;
+}
+
+/* Titre central */
+.titre-etape {
+  text-align: center;
+  color: #1B4332;
+  font-size: 26px;
+  margin-bottom: 35px;
+}
+
+.contenu-etape {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 35px;
+  align-items: center;
+  margin-bottom: 45px;
+}
+
+.texte-etape {
+  font-size: 19px;
+  line-height: 1.5;
+  font-weight: bold;
+  color: #5b6d5b;
+  text-align: left;
+}
+
+.image-etape img {
+  width: 100%;
+  height: 310px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  display: block;
+}
+
+/* CSS page etape */
+.conteneur-video {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.carte-video {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  text-decoration: none;
+}
+
+.miniature-video {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.carte-video:hover .miniature-video {
+  transform: scale(1.03);
+}
+
+.bouton-play {
+  position: absolute;
+  top: 46%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 68px;
+  height: 68px;
+  background-color: #1b4332;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  padding-left: 5px; /* Centre visuellement le triangle */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.bandeau-video {
+  position: absolute;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 82%;
+  background-color: #1b4332;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.titre-video {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.duree-video {
+  display: block;
+  font-size: 13px;
+  color: #d8e8de;
+  margin-top: 2px;
+}
+
+/* css agritech */
+
+.page-agritech {
+  max-width: 1050px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 25px 20px 50px;
+  flex: 1;
+}
+
+.titre-agritech {
+  text-align: center;
+  color: #111;
+  font-size: 28px;
+  margin-bottom: 14px;
+}
+
+.sous-titre-agritech {
+  text-align: center;
+  color: #6b7a6b;
+  font-size: 17px;
+  font-weight: bold;
+  max-width: 720px;
+  margin: 0 auto 40px auto;
+  line-height: 1.45;
+}
+
+.grille-agritech {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-bottom: 45px;
+}
+
+.colonne-agritech {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.badge-outil {
+  background-color: #2d6a4f;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 17px;
+  padding: 6px 22px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+/* Bloc Image  */
+.carte-outil {
+  background-color: #f4f7f4;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* Donne la même hauteur aux 3 blocs */
+  width: 100%;
+}
+
+.carte-outil img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+}
+
+.carte-outil p {
+  padding: 20px 18px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #222;
+  line-height: 1.45;
+  text-align: left;
+  margin: 0;
+}
+
+/* Pilule de conclusion en bas */
+.zone-conclusion {
+  text-align: center;
+}
+
+.banniere-conclusion {
+  display: inline-block;
+  background-color: #2d6a4f;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 19px;
+  padding: 12px 35px;
+  border-radius: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
 
 
 /* 6. PIED DE PAGE */
 
 .footer {
-    background-color: #546145;
-    color: white;
+  background-color: #546145;
+  color: white;
 
-    text-align: center;
-    padding: 20px;
+  text-align: center;
+  padding: 20px;
 
-    width: 95%;
-    margin: 50px auto 20px;
+  width: 95%;
+  margin: 50px auto 20px;
 }
 
 .footer h3 {
-    font-size: 16px;
-    margin-bottom: 5px;
+  font-size: 16px;
+  margin-bottom: 5px;
 }
 
 .footer p {
-    font-size: 14px;
+  font-size: 14px;
 }
+
+
+/* ADAPTATION AUX TÉLÉPHONES */
+@media screen and (max-width: 768px) {
+  .cartes-pepiniere {
+    grid-template-columns: 1fr;
+  }
+
+  .carte-etape.centree {
+    grid-column: auto;
+    max-width: 100%;
+  }
+
+  .fleche {
+    transform: rotate(90deg);
+    margin: 5px 0;
+  }
+}
+
 
 
 /* 7. RESPONSIVE : TABLETTES */
 
 @media screen and (max-width: 800px) {
 
-    .presentation {
-        grid-template-columns: 1fr
- }
+  .presentation {
+    grid-template-columns: 1fr
+  }
 }
