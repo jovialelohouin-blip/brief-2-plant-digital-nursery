@@ -11,19 +11,27 @@ body {
   background-color: #EAF3E8;
   color: #34483D;
   line-height: 1.6;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
+img, video, iframe {
+  max-width: 100%;
+  display: block;
+}
 
-/* 2. EN-TÊTE */
+/* 2. EN-TÊTE (HEADER) */
 
 .header {
   background-color: #546145;
   min-height: 85px;
   padding: 10px 30px;
-
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
 }
 
 .logo {
@@ -53,46 +61,41 @@ body {
   padding: 10px 22px;
   border-radius: 25px;
   font-weight: bold;
-  background-attachment: ;
+  transition: background-color 0.2s, color 0.2s;
 }
 
-
-.navigation a:hover {
+.navigation a:hover,
+.navigation a.active {
   background-color: #F8F8EF;
-  color: #821ece;
+  color: #173B29;
 }
 
-.navigation :active {
-  background-color: #F8F8EF;
-}
+/* 3. PAGE ACCUEIL : BANNIÈRE PRINCIPALE */
 
-/* 3. BANNIÈRE PRINCIPALE */
 
-.hero {
+.Accueil {
   min-height: 370px;
-  background-image: url(images/img\ bannière.jpg);
-  background-image: cover;
+  background-image: url("images/img bannière.jpg");
 
   background-size: cover;
   background-position: center;
-
   display: flex;
   align-items: flex-start;
-
   padding: 25px 35px;
   color: white;
 }
 
-.hero-content {
+.Accueil-contenu {
   max-width: 600px;
+  width: 100%;
 }
 
-.hero h1 {
+.Accueil h1 {
   font-size: 30px;
   margin-bottom: 5px;
 }
 
-.hero p {
+.Accueil p {
   font-size: 18px;
   font-weight: bold;
   max-width: 500px;
@@ -100,34 +103,31 @@ body {
 
 .button {
   display: inline-block;
-  margin-top: 75px;
-  margin-left: 300px;
-
+  margin-top: 40px;
   background-color: #AFC5A8;
   color: #173B29;
-
   padding: 12px 25px;
   border-radius: 25px;
-
   text-decoration: none;
   font-weight: bold;
-}
-.button:hover{
-    background-color: #5b6d5b;
-  color: #9d6648;
+  transition: background-color 0.2s, color 0.2s;
 }
 
+.button:hover {
+  background-color: #5b6d5b;
+  color: #ffffff;
+}
 
-/* 4. PRÉSENTATION DU PROJET */
+/* 4. PAGE ACCUEIL : PRÉSENTATION DU PROJET */
 
 .presentation {
   width: 90%;
   margin: 20px auto 40px;
-
+  padding: 20px;
+  border-radius: 15px;
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
   gap: 30px;
-
   align-items: center;
   background-color: #F7F8F1;
 }
@@ -144,15 +144,14 @@ body {
 }
 
 .presentation-image img {
-  height: 411px;
-  width: 538px;
+  width: 100%;
+  max-width: 538px;
+  height: 350px;
   object-fit: cover;
   border-radius: 20px;
-
 }
 
-
-/* 5. INTÉRÊT DU PROJET */
+/* 5. PAGE ACCUEIL : INTÉRÊT DU PROJET */
 
 .interet {
   width: 90%;
@@ -185,13 +184,14 @@ body {
   padding: 0 8px;
 }
 
-/* css page pépinière */
+/* 6. PAGE PÉPINIÈRE (LES 5 ÉTAPES) */
+
 .pepiniere {
   background-color: #e8f1eb;
   padding: 40px 20px;
-  font-family: Arial, sans-serif;
   text-align: center;
   max-width: 1000px;
+  width: 100%;
   margin: 0 auto;
 }
 
@@ -206,18 +206,23 @@ body {
   margin-bottom: 35px;
 }
 
-/* Organisation des cartes avec grid */
 .cartes-pepiniere {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   gap: 25px;
   align-items: center;
   max-width: 900px;
+  min-width: 850px;
   margin: 0 auto;
 }
 
 .carte-etape {
   width: 100%;
+}
+
+.carte-etape a {
+  text-decoration: none;
+  display: block;
 }
 
 .carte-etape.centree {
@@ -226,11 +231,9 @@ body {
   margin: 0 auto;
 }
 
-/* Images des cartes */
 .carte-etape img {
-  display: block;
   width: 100%;
-  height: 200px;
+  height: 220px;
   object-fit: cover;
   border-radius: 16px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
@@ -241,23 +244,32 @@ body {
   transform: scale(1.05);
 }
 
-/* Titres */
 .carte-etape h2 {
   color: #176b3a;
   font-size: 19px;
   padding: 15px 10px 0;
   margin: 0;
 }
-
-/* Style des flèches */
-.fleche {
-  font-size: 2rem;
-  font-weight: bold;
-  color: #1B4332;
-  margin-bottom: 30px;
+ 
+.titre-etape{
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+.titre-etape:hover {
+  color: #6b8e23;
 }
 
-/* css page etape */*
+.fleche {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1B4332;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+/* 7. PAGE DÉTAIL D'UNE ÉTAPE + VIDÉO */
 
 .page-etape {
   max-width: 950px;
@@ -267,9 +279,10 @@ body {
   flex: 1;
 }
 
-/* Bouton Retour */
+.zone-retour,
 .bouton-retour {
   margin-bottom: 15px;
+  text-align: left;
 }
 
 .btn-retour {
@@ -281,15 +294,14 @@ body {
   font-size: 14px;
   padding: 6px 18px;
   border-radius: 20px;
-  transition: background-color 0.2s;
+  transition: background-color 0.2s, color 0.2s;
 }
 
 .btn-retour:hover {
   background-color: #5b6d5b;
-  color: #e85c10;
+  color: #ffffff;
 }
 
-/* Titre central */
 .titre-etape {
   text-align: center;
   color: #1B4332;
@@ -315,37 +327,36 @@ body {
 
 .image-etape img {
   width: 100%;
-  height: 310px;
+  height: 300px;
   object-fit: cover;
   border-radius: 16px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-  display: block;
 }
 
-/* CSS page etape */
 .conteneur-video {
-  max-width: 720px;
+  max-width: 800px;
   margin: 0 auto;
+  width: 100%;
 }
 
+.video,
 .carte-video {
   position: relative;
   display: block;
   overflow: hidden;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   text-decoration: none;
+  width: 100%;
+  border-radius: 16px;
 }
 
+.video video,
+.video img,
 .miniature-video {
   width: 100%;
   height: 360px;
   object-fit: cover;
-  display: block;
-  transition: transform 0.3s ease;
-}
-
-.carte-video:hover .miniature-video {
-  transform: scale(1.03);
+  border-radius: 16px;
 }
 
 .bouton-play {
@@ -362,7 +373,7 @@ body {
   align-items: center;
   justify-content: center;
   font-size: 26px;
-  padding-left: 5px; /* Centre visuellement le triangle */
+  padding-left: 5px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
 }
 
@@ -371,7 +382,7 @@ body {
   bottom: 22px;
   left: 50%;
   transform: translateX(-50%);
-  width: 82%;
+  width: 88%;
   background-color: #1b4332;
   color: #ffffff;
   padding: 10px 20px;
@@ -393,7 +404,29 @@ body {
   margin-top: 2px;
 }
 
-/* css agritech */
+#boutonExplication {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 25px;
+    background-color: #546145;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#boutonExplication:hover {
+    background-color: #2d6a4f;
+}
+
+#explicationVideo {
+    text-align: center;
+}
+
+
+
+/* 8. PAGE AGRITECH */
 
 .page-agritech {
   max-width: 1050px;
@@ -433,7 +466,6 @@ body {
   align-items: center;
 }
 
-
 .badge-outil {
   background-color: #2d6a4f;
   color: #ffffff;
@@ -445,7 +477,6 @@ body {
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
 }
 
-/* Bloc Image  */
 .carte-outil {
   background-color: #f4f7f4;
   border-radius: 12px;
@@ -453,7 +484,7 @@ body {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
   display: flex;
   flex-direction: column;
-  height: 100%; /* Donne la même hauteur aux 3 blocs */
+  height: 100%;
   width: 100%;
 }
 
@@ -461,7 +492,6 @@ body {
   width: 100%;
   height: 240px;
   object-fit: cover;
-  display: block;
 }
 
 .carte-outil p {
@@ -474,7 +504,21 @@ body {
   margin: 0;
 }
 
-/* Pilule de conclusion en bas */
+/* Informations supplémentaires (JavaScript) */
+.information-cachee {
+  display: none;
+}
+
+.information-visible {
+  display: block;
+  background-color: #DCEBDD;
+  color: #1B4332;
+  padding: 15px;
+  border-radius: 12px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
 .zone-conclusion {
   text-align: center;
 }
@@ -490,19 +534,36 @@ body {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
+.suivant  {
+background-color: #e6ff2c;
+  border-radius: 30px;
 
 
-/* 6. PIED DE PAGE */
+}
+.precedent {
+  background-color: #e6ff2c;
+  border-radius: 30px;
+  
+
+}
+
+.zone {
+  display: flex;
+  gap:750px;
+}
+a {
+  text-decoration: none;
+}
+
+/* 9. PIED DE PAGE (FOOTER) */
 
 .footer {
   background-color: #546145;
   color: white;
-
   text-align: center;
   padding: 20px;
-
   width: 95%;
-  margin: 50px auto 20px;
+  margin: auto auto 20px;
 }
 
 .footer h3 {
@@ -514,11 +575,49 @@ body {
   font-size: 14px;
 }
 
+/*  10. ADAPTATION AUX TÉLÉPHONES (RESPONSIVE) */
 
-/* ADAPTATION AUX TÉLÉPHONES */
 @media screen and (max-width: 768px) {
-  .cartes-pepiniere {
+
+  .header {
+    flex-direction: column;
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .navigation {
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .navigation a {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .presentation,
+  .cartes-interet,
+  .cartes-pepiniere,
+  .contenu-etape,
+  .grille-agritech {
     grid-template-columns: 1fr;
+    gap: 20px;
+  }
+   
+  .pepiniere {
+    overflow-x: auto;
+  }
+  
+  .cartes-pepiniere {
+    grid-template-columns: 1fr auto 1fr;
+    min-width: 850px;
+
+  }
+
+  .fleche {
+    transform: none;
+    
   }
 
   .carte-etape.centree {
@@ -526,19 +625,23 @@ body {
     max-width: 100%;
   }
 
-  .fleche {
-    transform: rotate(90deg);
-    margin: 5px 0;
+  .texte-etape {
+    font-size: 16px;
   }
-}
 
+  .image-etape img {
+    height: 220px;
+  }
 
+  .video video,
+  .video img,
+  .miniature-video {
+    height: 250px;
+  }
 
-/* 7. RESPONSIVE : TABLETTES */
-
-@media screen and (max-width: 800px) {
-
-  .presentation {
-    grid-template-columns: 1fr
+  .bandeau-video {
+    bottom: 10px;
+    padding: 6px 12px;
+    width: 92%;
   }
 }

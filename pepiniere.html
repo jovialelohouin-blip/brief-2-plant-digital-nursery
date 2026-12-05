@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Plant Digital Nursery - Pépinière</title>
     <link rel="stylesheet" href="style.css">
+     <script src="script.js" defer></script>
 
 </head>
 
@@ -25,15 +26,20 @@
         </nav>
     </header>
     <!-- Bouton Retour -->
-        <div class="bouton-retour">
-            <a href="index.html" class="btn-retour">&larr; Retour à l'accueil</a>
-        </div>
+    <div class="bouton-retour">
+        <a href="index.html" class="btn-retour">&larr; Retour à l'accueil</a>
+    </div>
 
     <!-- CONTENU PRINCIPAL -->
 
     <main>
         <section class="pepiniere">
-            <h1>Les étapes de la pépinière du piment</h1>
+
+            <h1 id="titrePepiniere">Les étapes de la pépinière du piment</h1>
+
+            <p id="messagePepiniere" class="information-cachee">
+                Cliquez sur une image pour découvrir les différentes étapes de la pépinière du piment.
+            </p>
             <p>La pépinière est une étape importante dans la culture du piment. Elle permet de produire de jeunes
                 plants vigoureux dans de bonnes conditions avant leur repiquage au champ.</p>
 
@@ -41,7 +47,7 @@
 
                 <div class="carte-etape">
                     <a href="preparationplanche.html">
-                        <img src="images/img plant de semis.jpg" alt="Préparation de la planche">
+                        <img src="images/img plant de semis.jpg" alt="Préparation de la planche" >
                         <h2>1-Préparation de la planche</h2>
                     </a>
                 </div>
@@ -50,14 +56,14 @@
 
                 <div class="carte-etape">
                     <a href="semis.html">
-                        <img src="images/img semis.png" alt="Semis du piment">
+                        <img src="images/img semis.png" alt="Semis du piment" >
                         <h2>2-Semis du piment</h2>
                     </a>
                 </div>
 
                 <div class="carte-etape centree">
                     <a href="germination.html">
-                        <img src="images/img germination page etape.png" alt="Germination et levée">
+                        <img src="images/img germination page etape.png" alt="Germination et levée" >
                         <h2>3-Germination et levée</h2>
                     </a>
                 </div>
@@ -73,13 +79,16 @@
 
                 <div class="carte-etape">
                     <a href="repiquage.html">
-                        <img src="images/img repiquage.png" alt="Endurcissement et repiquage">
+                        <img src="images/img repiquage.png" alt="Endurcissement et repiquage" >
                         <h2>5-Endurcissement et repiquage</h2>
                     </a>
                 </div>
 
             </div>
         </section>
+        
+
+        </div>
     </main>
 
     <!-- PIED DE PAGE -->

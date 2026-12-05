@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Plant Digital Nursery - Préparation de la planche</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -33,31 +34,45 @@
         </div>
 
         <h1 class="titre-etape">Préparation de la planche</h1>
+        <p id="messageBienvenue" class="information-cachee">Découvrez les différentes étapes de préparation de la
+            pépinière de piment!
+        </p>
 
         <div class="contenu-etape">
             <p class="texte-etape">
-                La préparation de la planche consiste à nettoyer le terrain, enlever les mauvaises herbes, ameublir la terre et aménager une surface adaptée au semis des graines de piment. Cette étape favorise de bonnes conditions pour la germination et la croissance des jeunes plants.
+                La préparation de la planche consiste à nettoyer le terrain, enlever les mauvaises herbes, ameublir la
+                terre et aménager une surface adaptée au semis des graines de piment. Cette étape favorise de bonnes
+                conditions pour la germination et la croissance des jeunes plants.
             </p>
 
             <div class="image-etape">
-                <img src="images/img plant de semis.jpg" alt="Préparation de la planche de pépinière">
+                <img src="images/image_a1d27e91.jpg" alt="Préparation de la planche de pépinière" id="imagePreparation">
+
+                <p id="informationPreparation" class="information-cachee">
+                    Pour réussir cette étape, il faut nettoyer le terrain,
+                    retirer les mauvaises herbes, ameublir le sol et former
+                    une planche bien nivelée.
+                </p>
             </div>
         </div>
 
         <!-- Bloc Vidéo -->
         <div class="conteneur-video">
-    
-            <a href="videos/preparation-planche.mp4" class="carte-video">
-                <img src="images/video-preparation.jpg" alt="Vidéo préparation de la planche" class="miniature-video">
 
-                <div class="bouton-play">&#9654;</div>
+            <video controls autoplay loop playsinline width="800">
+                <source class="video" src="videos/1-preparation-de-la-planche.mp4" type="video/mp4">
+            </video>
+            <button id="boutonExplication">Voir les explications</button>
 
-                <div class="bandeau-video">
-                    <span class="titre-video">📹 Vidéo: préparation de la planche</span>
-                    <span class="duree-video">Durée: 40 secondes</span>
-                </div>
-            </a>
+            <p id="explicationVideo" class="information-cachee">
+                La préparation de la planche est une étape importante.
+                Elle consiste à nettoyer le terrain, ameublir le sol
+                et former une surface adaptée au semis du piment.
+            </p>
         </div>
+        <a href="semis.html" button class="suivant" > suivant→</button></a>
+
+
 
     </main>
 
